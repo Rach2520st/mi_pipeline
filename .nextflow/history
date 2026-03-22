@@ -1,0 +1,2 @@
+2026-03-21 19:21:39	2.1s	curious_kalman	OK	d828daeef77f391c456896a7a6384b5f76ceea41	f116b518-ba2f-4f03-a55e-e7165d73b00b	nextflow run hello
+2026-03-21 19:33:22	2.2s	silly_hamilton	OK	6578bd135a14ac73492173e5566b6731	2fabad2d-9451-49d7-89c8-a6137f5c66b6	nextflow run main.nf
